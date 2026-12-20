@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CB500 szerviz segédlet</title>
+<link rel="stylesheet" href="css/stilus.css">
+</head>
+<body>
+<a class="ugras" href="#tartalom">Ugrás a tartalomhoz</a>
+<header class="fej">
+  <button id="menugomb" class="menugomb" aria-expanded="false" aria-controls="menu">Menü</button>
+  <a class="cimer" href="#/"><b>CB500</b> szerviz</a>
+  <form id="keresoform" role="search">
+    <label for="kereso" class="rejtett">Keresés</label>
+    <input id="kereso" type="search" autocomplete="off" spellcheck="false" placeholder="Mit keresel? Például: olajcsere, fékbetét, termosztát">
+  </form>
+</header>
+<div class="lap">
+  <nav id="menu" class="menu" aria-label="Kategóriák"></nav>
+  <main id="tartalom" tabindex="-1"></main>
+</div>
+<noscript>Az oldalhoz engedélyezni kell a JavaScriptet.</noscript>
+<script src="js/adatok.js"></script>
+<script src="js/program.js"></script>
+</body>
+</html>
